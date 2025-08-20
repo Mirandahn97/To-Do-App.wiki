@@ -1,4 +1,2 @@
-Dette link vil føre dig til min flowcharts:
-https://www.figma.com/board/vd3iF8yBNDTv7pPxwGJTwa/To-Do-App?node-id=0-1&t=vs7KNSkg1YMIEFGV-1
-
-Dette er et skole projekt, hvor vi skal kode en To Do App, og det er første gang jeg skal lave en app
+Her inde kan du læse om det To Do App, jeg er igang med at lave.
+Dette er et skole projekt, så der er ikke noget revolutionerende over det. 
