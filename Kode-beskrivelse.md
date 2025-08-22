@@ -1,4 +1,4 @@
-#Beskrivelse:
+# Beskrivelse
 
 ### Enrty point:
 * Kald byg statisk HTML og hent darkmode.
