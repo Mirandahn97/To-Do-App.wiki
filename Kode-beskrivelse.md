@@ -14,6 +14,20 @@
 ### Byg liste:
 * Opretter kasser med tekst fra data i main container.
 
+### Enrty point pt2:
+* Kald byg statisk HTML og hent darkmode.
+
+### Hent darkmode:
+* Kig i localstorage -> er der data?
+* Ja:
+* Nej: Opret key og value i localstorage til darkmode og sæt value til "light".
+
+
+### On press add button:
+
+### Opret add list view:
+* Opret tekst bokse som kan skrives i.
+
 
 Det følgende link vil føre dig over til mit flowcharts, hvor du kan følge med i hvordan jeg ønsker min app skal komme til at fungere.
 
